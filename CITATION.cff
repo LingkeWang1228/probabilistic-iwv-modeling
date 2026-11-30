@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the associated article when using these research workflows."
+title: "Satellite comparison for probabilistic integrated water vapour modelling"
+type: software
+authors:
+  - given-names: Lingke
+    family-names: Wang
+    orcid: "https://orcid.org/0009-0009-0768-0436"
+preferred-citation:
+  type: article
+  title: "High-Resolution Integrated Water Vapor Estimation Using the Gaussian Mixed Long Short-Term Memory Network: A Satellite-Based Intercomparison and Data Fusion"
+  authors:
+    - given-names: Lingke
+      family-names: Wang
+      orcid: "https://orcid.org/0009-0009-0768-0436"
+    - given-names: Duo
+      family-names: Wang
+    - given-names: Joseph
+      family-names: Awange
+    - given-names: Hansjörg
+      family-names: Kutterer
+  journal: "IEEE Transactions on Geoscience and Remote Sensing"
+  volume: 63
+  year: 2025
+  doi: "10.1109/TGRS.2025.3638337"
